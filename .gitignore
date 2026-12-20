@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Runtime artifacts
+data/
+logs/
+*.db
+*.db-wal
+*.db-shm
+*.jsonl
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Browser / Node artifacts (if the project is extended privately)
+node_modules/
+profiles/
+session/

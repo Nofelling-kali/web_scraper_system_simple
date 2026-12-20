@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atlas-collector"
+version = "0.1.0"
+description = "A sanitized, dual-engine, thirteen-layer web data collection MVP."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Atlas Collector Contributors" }]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+# Optional real-Chromium browser fallback. The default install stays
+# zero-dependency and uses SimulatedBrowserBackend.
+browser = ["playwright>=1.40"]
+
+[project.scripts]
+atlas-demo = "demo.run_demo:main"
+atlas-bench = "benchmarks.bench:main"
+
+[tool.setuptools.packages.find]
+include = ["collector*", "demo*", "benchmarks*"]
